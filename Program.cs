@@ -1,4 +1,6 @@
-﻿using Alumnos;
+﻿// Alvin Asael Amaya Pineda | 20241930068
+
+using Alumnos;
 
 List<Alumno> alumnos = new List<Alumno>(8);
 
