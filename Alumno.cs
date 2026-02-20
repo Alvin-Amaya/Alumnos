@@ -1,4 +1,6 @@
-﻿using System;
+﻿// Alvin Asael Amaya Pineda | 20241930068
+
+using System;
 using System.Collections.Generic;
 using System.Text;
 
